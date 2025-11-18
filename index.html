@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <title>🏪STORE'S HUY</title>
+</head>
+
+<body>
+    <div class="container_1 text-center">
+        <div class="row">
+            <div class="col">
+                <div class="logo">
+                    <img src="./image/Mask Group.svg" alt="" class="image_logo">
+                    <div class="writing_logo">Food <span>WaGon</span></div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="address">
+                    Deliver to: <i class="bi bi-geo-alt-fill"></i>K502/40 đường 2 tháng 9
+                    Hòa Cường Nam, Hải Châu, Đà Nẵng.
+                </div>
+            </div>
+            <div class="col">
+                <div class="input_group d-flex align-items-center">
+                    <i class="bi bi-search me-2"></i>
+                    <input type="text" class="form-control input_search me-2" placeholder="Search Food">
+                    <!-- Login button có ID btnLogin để JS gắn sự kiện -->
+                    <button type="button" id="btnLogin" class="btn btn-outline-warning">
+                        <i class="bi bi-person-fill"></i> Login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="container_2">
+    <div class="title_order">
+        <h1 class="title_question">Are you starving?</h1>
+        <p class="title_question_p">
+            Within a few clicks, find meals that are accessible near you
+        </p>
+        <div class="order_card">
+            <div class="button_order">
+                <div class="button_delivery">
+                    <img src="./image/Icon.svg" alt="">
+                    Delivery
+                </div>
+
+                <div class="button_pickup">
+                    <i class="bi bi-bag-plus-fill"></i>
+                    Pickup
+                </div>
+            </div>
+            <div class="input_address">
+                <div class="input_enter">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <input type="text" placeholder="Enter Your Address">
+                </div>
+
+                <div class="button_find">
+                    <i class="bi bi-search"></i>
+                    Find Food
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="img_food">
+        <img src="./image/Image Base.svg" alt="">
+    </div>
+
+</div>
+
+	<div class="food_deals">
+		<div class="deal_card">
+			<div class="img_card" style="background-image: url(./image/Image_1.svg);">
+				<div class="percent_deal">
+					<div class="number_deal">
+						15
+					</div>
+					<div class="percent_number">
+						<div style="font-weight: bold;">%</div>
+						<div style="margin-top: -10px;">off</div>
+					</div>
+				</div>
+				<div class="name_dish">
+					Greys Vage
+				</div>
+				<div class="day_deal">
+					6 Days Remaining
+				</div>
+			</div>
+		</div>
+		<div class="deal_card">
+			<div class="img_card" style="background-image: url(./image/Image_2.svg);">
+				<div class="percent_deal">
+					<div class="number_deal">
+						10
+					</div>
+					<div class="percent_number">
+						<div style="font-weight: bold;">%</div>
+						<div style="margin-top: -10px;">off</div>
+					</div>
+				</div>
+				<div class="name_dish">
+					Greys Vage
+				</div>
+				<div class="day_deal">
+					6 Days Remaining
+				</div>
+			</div>
+		</div>
+		<div class="deal_card">
+			<div class="img_card" style="background-image: url(./image/Image_3.svg);">
+				<div class="percent_deal">
+					<div class="number_deal">
+						25
+					</div>
+					<div class="percent_number">
+						<div style="font-weight: bold;">%</div>
+						<div style="margin-top: -10px;">off</div>
+					</div>
+				</div>
+				<div class="name_dish">
+					Greys Vage
+				</div>
+				<div class="day_deal">
+					7 Days Remaining
+				</div>
+			</div>
+		</div>
+		<div class="deal_card">
+			<div class="img_card" style="background-image: url(./image/Image_4.svg);">
+				<div class="percent_deal">
+					<div class="number_deal">
+						20
+					</div>
+					<div class="percent_number">
+						<div style="font-weight: bold;">%</div>
+						<div style="margin-top: -10px;">off</div>
+					</div>
+				</div>
+				<div class="name_dish">
+					Greys Vage
+				</div>
+				<div class="day_deal">
+					8 Days Remaining
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container_3">
+		<div class="quesions_title">
+			How does it work
+		</div>
+		<div class="features">
+			<div class="function">
+				<i class="bi bi-geo-alt-fill"></i>
+				<div class="name_function">
+					Select location
+				</div>
+				<div class="describe_function">
+					Choose the location where your <br>
+					food will be delivered.
+				</div>
+			</div>
+			<div class="function">
+				<i class="bi bi-clipboard-fill"></i>
+				<div class="name_function">
+					Choose order
+				</div>
+				<div class="describe_function">
+					Check over hundreds of menus to <br>
+					pick your favorite food
+				</div>
+			</div>
+			<div class="function">
+				<i class="bi bi-calendar2-check-fill"></i>
+				<div class="name_function">
+					Pay advanced
+				</div>
+				<div class="describe_function">
+					It's quick, safe, and simple. Select <br>
+					several methods of payment
+				</div>
+			</div>
+			<div class="function">
+				<i class="bi bi-cup-hot-fill"></i>
+				<div class="name_function">
+					Enjoy meals
+				</div>
+				<div class="describe_function">
+					Food is made and delivered directly <br>
+					to your home.
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container_4">
+		<div class="name_items">
+			Popular items
+		</div>
+		<div class="popular_items">
+			<i class="bi bi-arrow-left-circle-fill" style="margin:200px 0 0 50px;"></i>
+			<div style="margin: 80px 0 0 30px; gap: 8px; display: flex;">
+				<div class="po_item">
+					<div class="image_item">
+						<img src="./image/Rectangle_1.svg" alt="">
+					</div>
+					<div class="name_item">
+						Cheese Burger
+					</div>
+					<div class="location_item">
+						<i class="bi bi-geo-alt-fill" style="font-size: 16px;"></i>
+						Burger Arena
+					</div>
+					<div class="name_item">
+						$3.88
+					</div>
+					<button class="button_item">Order Now</button>
+				</div>
+				<div class="po_item">
+					<div class="image_item">
+						<img src="./image/Rectangle_2.svg" alt="">
+					</div>
+					<div class="name_item">
+						Toffe’s Cake
+					</div>
+					<div class="location_item">
+						<i class="bi bi-geo-alt-fill" style="font-size: 16px;"></i>
+						Top Sticks
+					</div>
+					<div class="name_item">
+						$4.00
+					</div>
+					<button class="button_item">Order Now</button>
+				</div>
+				<div class="po_item">
+					<div class="image_item">
+						<img src="./image/Rectangle_3.svg" alt="">
+					</div>
+					<div class="name_item">
+						Dancake
+					</div>
+					<div class="location_item">
+						<i class="bi bi-geo-alt-fill" style="font-size: 16px;"></i>
+						Cake World
+					</div>
+					<div class="name_item">
+						$1.99
+					</div>
+					<button class="button_item">Order Now</button>
+				</div>
+				<div class="po_item">
+					<div class="image_item">
+						<img src="./image/Rectangle_4.svg" alt="">
+					</div>
+					<div class="name_item">
+						Crispy Sandwitch
+					</div>
+					<div class="location_item">
+						<i class="bi bi-geo-alt-fill" style="font-size: 16px;"></i>
+						Fastfood Dine
+					</div>
+					<div class="name_item">
+						$3.00
+					</div>
+					<button class="button_item">Order Now</button>
+				</div>
+				<div class="po_item">
+					<div class="image_item">
+						<img src="./image/Rectangle_5.svg" alt="">
+					</div>
+					<div class="name_item">
+						Thai Soup
+					</div>
+					<div class="location_item">
+						<i class="bi bi-geo-alt-fill" style="font-size: 16px;"></i>
+						Foody man
+					</div>
+					<div class="name_item">
+						$2.79
+					</div>
+					<button class="button_item">Order Now</button>
+				</div>
+			</div>
+			<i class="bi bi-arrow-right-circle-fill" style="margin:200px 0 0 30px;"></i>
+		</div>
+
+	</div>
+	<div class="container_5">
+		<div class="title_restaurant">
+			Featured Restaurants
+		</div>
+		<div class="restaurants">
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image1.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						20% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-1.svg" alt="">
+					<div class="name_res">
+						<div>
+							Foodworld
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							46
+						</span>
+					</div>
+				</div>
+				<div class="badge_res">
+					Opens tomorrow
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image2.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						15% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-2.svg" alt="">
+					<div class="name_res">
+						<div>
+							Pizzahub
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							40
+						</span>
+					</div>
+				</div>
+				<div class="badge_res">
+					Opens tomorrow
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image3.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						10% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-3.svg" alt="">
+					<div class="name_res">
+						<div>
+							Donuts hut
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							20
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image4.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						15% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-4.svg" alt="">
+					<div class="name_res">
+						<div>
+							Donuts hut
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							50
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image5.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						10% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-5.svg" alt="">
+					<div class="name_res">
+						<div>
+							Ruby Tuesday
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							26
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image6.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						25% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-6.svg" alt="">
+					<div class="name_res">
+						<div>
+							Kuakata Fried Chicken
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							53
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image7.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						10% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-7.svg" alt="">
+					<div class="name_res">
+						<div>
+							Red Square
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							45
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+			<div class="card_restaurant">
+				<div class="img_card_deal" style="background-image: url(./image/Image8.svg);">
+					<div class="card_deal">
+						<i class="bi bi-pin-angle-fill"></i>
+						10% off
+					</div>
+					<div class="card_fast">
+						<i class="bi bi-clock-fill"></i>
+						Fast
+					</div>
+				</div>
+				<div class="logo_name_res">
+					<img src="./image/Image-8.svg" alt="">
+					<div class="name_res">
+						<div>
+							Taco Bell
+						</div>
+						<span style="font-weight: normal;">
+							<i class="bi bi-star-fill"></i>
+							35
+						</span>
+					</div>
+				</div>
+				<div class="badge_res_now">
+					Opens Now
+				</div>
+			</div>
+		</div>
+		<button class="view_all">View All ></button>
+	</div>
+	<div class="container_6">
+		<div class="title_view">
+			<div class="name_view">
+				Search by Food
+			</div>
+			<div class="button_view">
+				<button class="button_view_all"> View All ></button>
+				<button class="button_arrow">
+					<i class="bi bi-arrow-left-circle-fill"></i>
+				</button>
+				<button class="button_arrow">
+					<i class="bi bi-arrow-right-circle-fill"></i>
+				</button>
+			</div>
+		</div>
+		<div class="food_items">
+			<div class="image_food_item">
+				<img src="./image/monan1.svg" alt="">
+				<p>Pizza</p>
+			</div>
+			<div class="image_food_item">
+				<img src="./image/monan2.svg" alt="">
+				<p>Burger</p>
+			</div>
+			<div class="image_food_item">
+				<img src="./image/monan3.svg" alt="">
+				<p>Noodles</p>
+			</div>
+			<div class="image_food_item">
+				<img src="./image/monan4.svg" alt="">
+				<p>Sub-sandiwch</p>
+			</div>
+			<div class="image_food_item">
+				<img src="./image/monan5.svg" alt="">
+				<p>Chowmein</p>
+			</div>
+			<div class="image_food_item">
+				<img src="./image/monan6.svg" alt="">
+				<p>Steak</p>
+			</div>
+
+		</div>
+	</div>
+	<div class="container_7">
+		<div class="card_features">
+			<div class="card_fea">
+				<img src="./image/sale.svg" alt="">
+				<div class="name_card_fea">
+					Daily <br>
+					Discounts
+				</div>
+			</div>
+			<div class="lines_fea">
+			</div>
+			<div class="card_fea">
+				<img src="./image/diachi.svg" alt="">
+				<div class="name_card_fea">
+					Live <br>
+					Tracing
+				</div>
+			</div>
+			<div class="lines_fea">
+			</div>
+			<div class="card_fea">
+				<img src="./image/o'clock.svg" alt="">
+				<div class="name_card_fea">
+					Quick <br>
+					Delivery
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container_8">
+		<img src="./image/iPhone-8-2.svg" alt="" class="img_install">
+		<img src="./image/iPhone-8-1.svg" alt="" class="img_install_above">
+		<div class="curve-shape">
+		</div>
+		<div class="install_the_app">
+			<div class="name_install">
+				Install the app
+			</div>
+			<p>
+				It's never been easier to order food. Look for the <br>
+				finest discounts and you'll be lost in a world of <br>
+				delectable food.
+			</p>
+			<div class="installed_on">
+				<button class="button_installed">
+					<i class="bi bi-google-play"></i>
+					<div class="name_installed">
+						Get it on <br>
+						<span>
+							Google Play
+						</span>
+					</div>
+				</button>
+				<button class="button_installed">
+					<i class="bi bi-apple"></i>
+					<div class="name_installed">
+						Download on the <br>
+						<span>
+							App Store
+						</span>
+					</div>
+				</button>
+			</div>
+		</div>
+	</div>
+	<div class="container_9">
+		<div class="card mb-3 mt-xl-5 border-0" style="height: 435px; width: 100%; box-shadow: 0 10px 20px #7C7C7C47;">
+			<div class="row g-0">
+				
+				<div class="col-md-4 d-flex align-items-center">
+					<div class="card-body">
+						<div class="card-title"><span>Best deals </span> Crispy <br> Sandwiches</div>
+						<p class="card-text mt-2">
+							Enjoy the large size of sandwiches. Complete <br>
+							perfect slice of sandwiches.
+						</p>
+						<button class="button_card_title mt-lg-5">
+							Proceed to order >
+						</button>
+					</div>
+				</div>
+				
+				<div class="col-md-8">
+					<img src="./image/Right-9-1.svg" class="img-fluid rounded-end h-100 w-100 object-fit-cover"
+						alt="...">
+				</div>
+			</div>
+		</div>
+		<div class="card mb-3 mt-5 border-0" style="height: 435px; width: 100%; box-shadow: 0 4px 8px #7C7C7C47;">
+			<div class="row g-0">
+				<div class="col-md-8">
+					<img src="./image/Image-9-1.svg" class="img-fluid rounded-start" alt="...">
+				</div>
+				<div class="col-md-4">
+					<div class="card-body mt-5">
+						<div class="card-title"><span>Celebrate parties
+								with</span> Fried Chicken</div>
+						<p class="card-text">Get the best fried chicken smeared with a lip <br>
+							smacking lemon chili flavor.Check out <br>
+							best deals for fried chicken.</p>
+						<button class="button_card_title mt-lg-5">
+							Proceed to order >
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="card mb-3 mt-xl-5 border-0" style="height: 435px; width: 100%; box-shadow: 0 4px 8px #7C7C7C47;">
+			<div class="row g-0">
+				
+				<div class="col-md-4 d-flex align-items-center">
+					<div class="card-body">
+						<div class="card-title"><span>Wanna eat hot
+								& spicy </span> Pizza?</div>
+						<p class="card-text mt-2">
+							Pair up with a friend and enjoy the <br>
+							hot and crispy pizza pops. Try it <br>
+							with the best deals.
+						</p>
+						<button class="button_card_title mt-lg-5">
+							Proceed to order >
+						</button>
+					</div>
+				</div>
+				
+				<div class="col-md-8">
+					<img src="./image/Image-9-2.svg" class="img-fluid rounded-end h-100 w-100 object-fit-cover"
+						alt="...">
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container_10">
+		<div class="quesion_client">
+			Are you ready to order with <br>
+			the best deals?
+		</div>
+		<button class="quesion_button">
+			Proceed to order >
+		</button>
+	</div>
+	<div class="container_11">
+		<div class="our_top_cities">
+			<div class="title_our-top">
+				Our top cities
+			</div>
+			<div class="list_our_top">
+				<ul>
+					<li>San Francisco</li>
+					<li>Miami</li>
+					<li>San Diego</li>
+					<li>East Bay</li>
+					<li>Long Beach</li>
+				</ul>
+				<ul>
+					<li>Los Angeles</li>
+					<li>Washington DC</li>
+					<li>Seattle</li>
+					<li>Portland</li>
+					<li>Nashville</li>
+				</ul>
+				<ul>
+					<li>New York City</li>
+					<li>Orange County</li>
+					<li>Atlanta</li>
+					<li>Charlotte</li>
+					<li>Denver</li>
+				</ul>
+				<ul>
+					<li>Chicago</li>
+					<li>Phoenix</li>
+					<li>Las Vegas</li>
+					<li>Sacramento</li>
+					<li>Oklahoma City</li>
+				</ul>
+				<ul>
+					<li>Columbus</li>
+					<li>New Mexico</li>
+					<li>Albuquerque</li>
+					<li>Sacramento</li>
+					<li>New Orleans</li>
+				</ul>
+			</div>
+		</div>
+		<div class="menu_subscription">
+			<div class="item_menu">
+				<div class="name_menu">
+					Company
+				</div>
+				<li>About us</li>
+				<li>Team</li>
+				<li>Careers</li>
+				<li>Blog</li>
+			</div>
+			<div class="item_menu">
+				<div class="name_menu">
+					Contact
+				</div>
+				<li>Help & Support</li>
+				<li>Partner with us </li>
+				<li>Ride with us</li>
+			</div>
+			<div class="item_menu">
+				<div class="name_menu">
+					Legal
+				</div>
+				<li>Terms & Conditions</li>
+				<li>Refund & Cancellation</li>
+				<li>Privacy Policy</li>
+				<li>Cookie Policy</li>
+			</div>
+			<div class="follow_us">
+				<div class="title_follow">
+					FOLLOW US
+				</div>
+				<div class="logo_follow">
+					<i class="bi bi-instagram"></i>
+					<i class="bi bi-facebook"></i>
+					<i class="bi bi-twitter"></i>
+				</div>
+				<p style="margin:0;">Receive exclusive offers in your mailbox</p>
+				<p style="margin:0;">📧huy108684@gmail.com</p>
+				<p style="margin:0;">🤙033 572 3***</p>
+				<p style="margin:0;">👱FACEBOOK: Huy Huỳnh </p>
+				<div style="display:flex ;">
+					<div class="input_follow">
+						<i class="bi bi-envelope-fill"></i>
+						<input type="text" placeholder="Enter Your email">
+					</div>
+					<button class="button_sub">
+						Subscription
+					</button>
+				</div>
+			</div>
+		</div>
+		<div class="end">
+			<div class="end_1">
+				All rights Reserved <span> © Your Company, 2021 </span>
+			</div>
+			<div class="end_2">
+				Made with <i class="bi bi-heart-fill"></i> by <span>Themewagon</span>
+			</div>
+		</div>
+	</div>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+		crossorigin="anonymous"></script>
+		<script src="script.js"></script>
+		
+</body>
+
+</html>

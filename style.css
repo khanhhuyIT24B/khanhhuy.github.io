@@ -1,0 +1,1908 @@
+.container_1 {
+	height: 78px;
+}
+
+/*logo*/
+.logo {
+	width: 197px;
+	height: 37px;
+	display: flex;
+	margin: 21px 0 0 200px;
+}
+
+.writing_logo {
+	display: flex;
+	width: 150px;
+	height: 37px;
+	font-size: 30.5px;
+	font-weight: bold;
+	color: #eeff06;
+	margin-left: 15px;
+	justify-content: center;
+	align-items: center;
+}
+
+.writing_logo span {
+	color: #0bf723;
+	margin-left: 0;
+}
+
+.image_logo {
+	width: 37px;
+	height: 40px;
+}
+
+
+/* địa chỉ */
+.address {
+	width: 565px;
+	height: 25px;
+	font-weight: bold;
+	font-size: 18px;
+	margin-top: 26px;
+	margin-left: 20px;
+}
+
+.address span {
+	font-weight: normal;
+}
+
+.address i {
+	color: #8f0ccc;
+}
+
+/* tìm kiếm */
+.input_group {
+	display: flex;
+	margin-top: 16px;
+	margin-left: 130px;
+	width: 272px;
+	height: 46px;
+}
+
+.input_group i {
+	color: #ff0e0e;
+	font-size: 18px;
+	margin-right: 1px;
+	margin-top: 10px;
+}
+
+.input_search {
+	width: 154px;
+	height: 46px;
+	border: none;
+	outline: none;
+	font-weight: bold;
+	font-size: 18px;
+}
+
+.input_group button {
+	width: 118px;
+	border-radius: 5px;
+	border: none;
+	font-size: 18px;
+	font-weight: bold;
+	box-shadow: 0 4px 8px #ee2f3c;
+}
+
+/* giới thiệu */
+.container_2 {
+	display: flex;
+	width: auto;
+	height: 600px;
+	background-image: url(./image/container_2.svg);
+}
+
+.title_order {
+	width: 856px;
+	height: 355px;
+	padding: 132px 0 0 200px;
+}
+
+.title_question {
+	color: #FFFFFF;
+	font-size: 70px;
+	font-weight: bold;
+}
+
+.title_question_p {
+	color: #504F4F;
+	font-size: 20px;
+	margin-bottom: 32px;
+}
+
+.order_card {
+	width: 856px;
+	height: 194px;
+	border-radius: 16px;
+	background-color: #FFFFFF;
+	padding-top: 1px;
+}
+
+.button_order {
+	display: flex;
+	width: 856px;
+	height: 86px;
+}
+
+.button_delivery {
+	width: 148px;
+	height: 38px;
+	border-radius: 8px;
+	background-color: #941af79c;
+	color: #f01616;
+	font-weight: bold;
+	margin: 23px 0 0 23px;
+	padding: 5px 0 0 24px;
+}
+
+.button_pickup {
+	width: 148px;
+	height: 38px;
+	border: none;
+	font-weight: bold;
+	color: #757575;
+	margin: 23px 0 0 23px;
+	padding: 5px 0 0 24px;
+}
+
+/* nhập địa chỉ order */
+.input_address {
+	display: flex;
+	width: 856px;
+	height: 108px;
+	border-top: 1px solid #9a9999;
+}
+
+.input_enter {
+	width: 593px;
+	height: 49px;
+	background-color: #F5F5F5;
+	border-radius: 8px;
+	margin: 29px 0 0 24px;
+}
+
+.input_enter input {
+	width: 450px;
+	background-color: #F5F5F5;
+	border: none;
+	outline: none;
+	margin-top: 11px;
+}
+
+.input_enter i {
+	color: #FF7474;
+	margin-left: 16px;
+}
+
+.button_find {
+	width: 199px;
+	height: 60px;
+	background: linear-gradient(to bottom, #FF7A7A, #F65900);
+	border-radius: 8px;
+	margin: 23px 0 0 16px;
+	color: #FFFFFF;
+	font-weight: bold;
+	padding: 19px 0 0 50px;
+}
+
+.img_food img {
+	width: 400px;
+	height: auto;
+	margin: 245px 0 0 240px;
+}
+
+/* phần ưu đãi */
+.food_deals {
+	display: flex;
+	width: 1175px;
+	height: 415px;
+	margin: 80px 0 0 200px;
+}
+
+.deal_card {
+	width: 290px;
+	height: auto;
+	margin-right: 10px;
+}
+
+.img_card {
+	width: 290px;
+	height: 301px;
+	border-radius: 16px;
+	padding: 1px;
+}
+
+.percent_deal {
+	display: flex;
+	width: 120px;
+	height: 83px;
+	background-color: #FFB30E;
+	color: #FFFFFF;
+	border-radius: 0 16px 0 16px;
+	margin: 217px 0 0 -1px;
+}
+
+.number_deal {
+	font-size: 55px;
+	margin-left: 12px;
+	font-weight: bold;
+}
+
+.percent_number {
+	width: auto;
+	height: 41px;
+	font-size: 22px;
+	margin-top: 15px;
+}
+
+.name_dish {
+	color: #424242;
+	font-weight: bold;
+	font-size: 20px;
+	margin-top: 32px;
+}
+
+.day_deal {
+	width: 204px;
+	height: 42px;
+	border-radius: 8px;
+	font-weight: bold;
+	color: #F17228;
+	background-color: #F1722833;
+	font-size: 20px;
+	padding: 5px 0 0 10px;
+	margin-top: 14px;
+}
+
+/* phần các dịch vụ */
+.container_3 {
+	width: 1535px;
+	height: 518px;
+	background: linear-gradient(to bottom, #fcf1d9, #FDEDCA00);
+	margin-top: 80px;
+	padding: 1px;
+}
+
+.quesions_title {
+	color: #F17228;
+	font-weight: bold;
+	font-size: 40px;
+	margin: 80px 0 0 600px;
+}
+
+.features {
+	display: flex;
+	width: 1224px;
+	height: 239px;
+	margin: 71px 0 0 168px;
+	gap: 8px;
+}
+
+.function {
+	width: 300px;
+	height: 239px;
+}
+
+.function i {
+	display: flex;
+	font-size: 90px;
+	color: #FFB800;
+	margin-left: 110px;
+	box-shadow: 0 4px 8px #FFB30E; /* đổ bóng */
+}
+
+.name_function {
+	font-weight: bold;
+	color: #434343;
+	font-size: 20px;
+	margin: 41px 0 0 90px;
+}
+
+.describe_function {
+	width: 300px;
+	height: 50px;
+	color: #9E9E9E;
+	font-size: 16px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+/* phần các mặt hàng phổ biến */
+.container_4 {
+	width: 1535px;
+	height: 518px;
+	background-color: #FDEDCA00;
+
+}
+
+.name_items {
+	color: #212121;
+	font-size: 41px;
+	font-weight: bold;
+	margin-left: 636px;
+}
+
+.popular_items {
+	display: flex;
+	width: 1535px;
+	height: 469px;
+}
+
+.popular_items i {
+	font-size: 56px;
+	color: #FFB20E;
+}
+
+.po_item {
+	width: 245px;
+	height: 469px;
+}
+
+.image_item img {
+	width: 245px;
+	height: auto;
+	border-radius: 14px;
+}
+
+.name_item {
+	font-size: 20px;
+	font-weight: bold;
+	color: #424242;
+	margin-top: 16px;
+}
+
+.location_item {
+	color: #FFB30E;
+	font-size: 20px;
+	margin-top: 8px;
+}
+
+.button_item {
+	width: 245px;
+	height: 60px;
+	background-color: #F17228;
+	color: #FFFFFF;
+	border-radius: 8px;
+	border: none;
+	margin-top: 10px;
+}
+
+.container_5 {
+	width: 1225px;
+	height: 1225px;
+	margin: 120px 0 0 135px;
+	padding: 1px;
+}
+
+.title_restaurant {
+	color: #212121;
+	font-weight: bold;
+	font-size: 41px;
+	margin-left: 430px;
+}
+
+.restaurants {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 19px;
+	width: 1325px;
+	height: 970px;
+	margin-top: 80px;
+}
+
+.card_restaurant {
+	width: 300px;
+	height: 463px;
+}
+
+.img_card_deal {
+	display: flex;
+	width: 300px;
+	height: 280px;
+	border-radius: 16px;
+	padding: 1px;
+}
+
+.card_deal {
+	width: 120px;
+	height: 40px;
+	border-radius: 8px;
+	font-weight: bold;
+	font-size: 18px;
+	color: #FFFFFF;
+	background-color: #F17228;
+	margin: 20px 0 0 20px;
+	padding: 7px 0 0 10px;
+}
+
+.card_fast {
+	width: 90px;
+	height: 40px;
+	background-color: #FFB30E;
+	color: #FFFFFF;
+	border-radius: 8px;
+	font-weight: bold;
+	font-size: 18px;
+	margin: 20px 0 0 5px;
+	padding: 7px 0 0 10px;
+}
+
+.logo_name_res {
+	display: flex;
+	width: 300px;
+	height: 64px;
+	margin-top: 24px;
+}
+
+.logo_name_res img {
+	width: 64px;
+	height: auto;
+}
+
+.name_res {
+	width: 216px;
+	font-size: 18px;
+	color: #424242;
+	margin-left: 20px;
+	font-weight: bold;
+}
+
+.name_res span {
+	color: #FFB30E;
+}
+
+.badge_res {
+	width: 180px;
+	height: 40px;
+	border-radius: 16px;
+	background-color: #F1722833;
+	font-weight: bold;
+	font-size: 18px;
+	color: #F17228;
+	padding: 6px 0 0 13px;
+	margin-top: 25px;
+}
+
+.badge_res_now {
+	font-weight: bold;
+	font-size: 18px;
+	height: 40px;
+	border-radius: 16px;
+	width: 120px;
+	background-color: #79B93C33;
+	color: #79B93C;
+	padding: 6px 0 0 13px;
+	margin-top: 25px;
+}
+
+.view_all {
+	width: 160px;
+	height: 55px;
+	background: linear-gradient(to bottom, #10fa56, #0c77da);
+	border-radius: 14px;
+	color: #FFFFFF;
+	border: none;
+	margin-left: 550px;
+	margin-top: 50px;
+	font-weight: bold;
+}
+
+/* phần tìm kiếm theo thực phẩm */
+.container_6 {
+	width: 1525px;
+	height: 571px;
+	background-color: #FEFAF1;
+	margin-top: 50px;
+	padding: 1px;
+}
+
+.title_view {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 1225px;
+	height: 76px;
+	margin: 70px auto;
+	padding: 0 20px;
+	box-sizing: border-box;
+}
+
+.name_view {
+	color: #212121;
+	font-size: 41px;
+	font-weight: bold;
+}
+
+.button_view {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.button_view_all {
+	width: 93px;
+	height: 66px;
+	border: none;
+	background-color: #FEFAF1;
+	font-size: 16px;
+	color: #8bff0e;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+.button_arrow {
+	width: 76px;
+	height: 66px;
+	border: none;
+	background-color: #FEFAF1;
+	color: #79fa01;
+	font-size: 50px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+}
+
+.food_items {
+	display: flex;
+	width: 1225px;
+	height: 270px;
+	margin: 70px auto;
+	gap: 6px;
+}
+
+.image_food_item {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
+	width: 200px;
+	height: 270px;
+}
+
+.image_food_item img {
+	width: 200px;
+	height: auto;
+	border-radius: 50%;
+}
+
+.image_food_item p {
+	font-weight: bold;
+	font-size: 18px;
+	margin-top: 26px;
+}
+
+/* phần đặt trưng */
+.container_7 {
+	width: 1525px;
+	height: 456px;
+	background-color: #FEEFD0;
+	padding: 1px;
+}
+
+.card_features {
+	display: flex;
+	width: 1000px;
+	height: 246px;
+	background-color: #FFFFFF;
+	border-radius: 46px;
+	margin: 130px 0 0 270px;
+	padding: 1px;
+}
+
+.card_fea {
+	display: flex;
+	width: 260px;
+	height: 136px;
+	margin: 55px 0 0 45px;
+}
+
+.card_fea img {
+	width: 116px;
+	height: auto;
+}
+
+.name_card_fea {
+	background: linear-gradient(to bottom, #FB3C00, #FFB800);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	font-weight: bold;
+	font-size: 26px;
+	text-align: start;
+	margin: 26px 0 0 15px;
+}
+
+.lines_fea {
+	width: 2px;
+	height: 96px;
+	background-color: #CFCFCF;
+	margin: 75px 0 0 35px;
+}
+
+/* phần cài đặt ứng dụng */
+.container_8 {
+	width: 1525px;
+	height: 589px;
+	background-color: #FEEFD0;
+	position: relative;
+	padding: 1px;
+}
+
+.curve-shape {
+	display: flex;
+	align-items: flex-end;
+	width: 1525px;
+	height: 250px;
+	background-color: #FFB30E;
+	clip-path: path("M0,0 Q762.5,240 1525,103 L1525,147 L1525,250 L0,250 Z");
+	justify-content: flex-end;
+	position: absolute;
+	bottom: 0;
+	z-index: 1;
+}
+
+.img_install {
+	width: 319px;
+	height: auto;
+	z-index: 2;
+	position: absolute;
+	bottom: 0;
+	margin: 164px 0 0 220px;
+}
+
+.img_install_above {
+	width: 328px;
+	height: auto;
+	z-index: 3;
+	position: absolute;
+	margin: 65px 0 0 490px;
+}
+
+.install_the_app {
+	width: 460px;
+	height: 263px;
+	margin: 118px 0 0 900px;
+}
+
+.name_install {
+	background: linear-gradient(to bottom, #FFB800, #FF8A00);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	font-weight: bold;
+	font-size: 60px;
+}
+
+.install_the_app p {
+	color: #827E7E;
+	font-size: 15px;
+	margin-top: 10px;
+}
+
+.installed_on {
+	display: flex;
+	gap: 10px;
+}
+
+.button_installed {
+	display: flex;
+	width: 202px;
+	height: 60px;
+	background-color: #FFFFFF;
+	border-radius: 5px;
+	margin-top: 20px;
+	border: none;
+	box-shadow: 0 4px 8px #FFB30E;
+}
+
+.button_installed i {
+	font-size: 35px;
+	color: #F17228;
+	margin-left: 10px;
+}
+
+.name_installed {
+	text-align: left;
+	margin-left: 10px;
+}
+
+.name_installed span {
+	font-weight: bold;
+	font-size: 20px;
+	color: #212121;
+}
+
+.container_9 {
+	width: 1225px;
+	height: 1506px;
+	margin-top: 100px;
+	margin-left: 180px;
+}
+
+.card-title {
+	color: #FFB30E;
+	font-size: 40px;
+	font-weight: bold;
+}
+
+.card-title span {
+	color: #353535;
+}
+
+.button_card_title {
+	width: 350px;
+	height: 55px;
+	border-radius: 8px;
+	background: linear-gradient(to bottom, #3c7ceb, #fa1e1e);
+	color: #FFFFFF;
+	font-weight: bold;
+	font-size: 16px;
+	border: none;
+	box-shadow: 0 4px 8px #ff4e0e;
+}
+
+/* phần câu hỏi khách hàng */
+.container_10 {
+	display: flex;
+	width: 1525px;
+	height: 400px;
+	background-image: url(./image/Image-10-1.svg);   /* nền*/
+	padding: 1px;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 100px;
+}
+
+.quesion_client {
+	display: flex;
+	height: 100px;
+	justify-content: center;
+	flex-wrap: wrap;
+	align-items: center;
+	color: #FFFFFF;
+	font-weight: bold;
+	font-size: 55px;
+	text-align: center;
+}
+
+.quesion_button {
+	width: 233px;
+	height: 55px;
+	border-radius: 8px;
+	background: linear-gradient(to bottom, #a7f128, #f19028);
+	color: #FFFFFF;
+	font-weight: bold;
+	font-size: 16px;
+	border: none;
+	box-shadow: 0 4px 8px #6b23aa;
+}
+
+.container_11 {
+	width: 100%;
+	height: 836px;
+	background-color: #212121;
+	color: #FFFFFF;
+	padding: 1px;
+}
+
+.our_top_cities {
+	width: 1125px;
+	height: 236px;
+	margin: 90px 0 0 190px;
+}
+
+.title_our-top {
+	width: 131px;
+	height: 30px;
+	font-weight: bold;
+	font-size: 20px;
+
+}
+
+.list_our_top {
+	display: flex;
+	width: 1125px;
+	height: 154px;
+	gap: 90px;
+}
+
+.list_our_top ul {
+	width: 144px;
+	height: 154px;
+	margin-top: 40px;
+	list-style: none;
+}
+
+/* phần menu */
+.menu_subscription {
+	display: flex;
+	width: 1125px;
+	height: 383px;
+	border-top: 2px solid #424242;
+	margin: 40px 0 0 190px;
+	gap: 25px;
+}
+
+.item_menu {
+	width: 167px;
+	height: 186px;
+	margin-top: 63px;
+}
+
+.name_menu {
+	font-weight: bold;
+	font-size: 18px;
+	color: #FFFFFF;
+	margin-bottom: 25px;
+}
+
+.item_menu li {
+	list-style: none;
+}
+
+.follow_us {
+	width: 460px;
+	height: 254px;
+	margin: 60px 0 0 100px;
+}
+
+.title_follow {
+	color: #ADADAD;
+	font-weight: bold;
+	font-size: 18px;
+}
+
+.logo_follow {
+	display: flex;
+	color: #9f9e9e;
+	gap: 15px;
+	margin-top: 40px;
+}
+
+.follow_us p {
+	margin-top: 35px;
+}
+
+.input_follow {
+	width: 300px;
+	height: 60px;
+	border-radius: 8px;
+	background-color: #424242;
+	color: #ADADAD;
+	font-size: 18px;
+	padding: 15px 0 0 10px;
+}
+
+.input_follow input {
+	background-color: #424242;
+	border: none;
+	outline: none;
+}
+
+.button_sub {
+	width: 120px;
+	height: 60px;
+	border-radius: 8px;
+	background: linear-gradient(to bottom, #4edc91, #2ff291);
+	box-shadow: 0 4px 8px #78fb05;
+	border: none;
+	color: #FFFFFF;
+	font-size: 16px;
+	font-weight: bold;
+	margin-left: 10px;
+}
+
+.end {
+	display: flex;
+	width: 1125px;
+	height: 53px;
+	border-top: 2px solid #424242;
+	margin-left: 190px;
+	color: #F5F5F5;
+}
+
+.end_1 {
+	width: 100%;
+	height: 18px;
+	font-size: 14px;
+	margin-top: 16px;
+}
+
+.end_1 span {
+	font-weight: bold;
+}
+
+.end_2 {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	width: 100%;
+	height: 18px;
+	gap: 5px;
+	margin-top: 16px;
+}
+
+.end_2 i {
+	color: #fa1240;
+}
+
+.end_2 span {
+	font-weight: bold;
+}
+.container_1 {
+	height: 78px;
+}
+
+/*logo*/
+.logo {
+	width: 197px;
+	height: 37px;
+	display: flex;
+	margin: 21px 0 0 200px;
+}
+
+.writing_logo {
+	display: flex;
+	width: 150px;
+	height: 37px;
+	font-size: 30.5px;
+	font-weight: bold;
+	color: #eeff06;
+	margin-left: 15px;
+	justify-content: center;
+	align-items: center;
+}
+
+.writing_logo span {
+	color: #FFB30E;
+	margin-left: 0;
+}
+
+.image_logo {
+	width: 37px;
+	height: 40px;
+}
+
+
+/* địa chỉ */
+.address {
+	width: 565px;
+	height: 25px;
+	font-weight: bold;
+	font-size: 18px;
+	margin-top: 26px;
+	margin-left: 20px;
+}
+
+.address span {
+	font-weight: normal;
+}
+
+.address i {
+	color: #FFB30E;
+}
+
+/* tìm kiếm */
+.input_group {
+	display: flex;
+	margin-top: 16px;
+	margin-left: 130px;
+	width: 272px;
+	height: 46px;
+}
+
+.input_group i {
+	color: #FFB30E;
+	font-size: 18px;
+	margin-right: 1px;
+	margin-top: 10px;
+}
+
+.input_search {
+	width: 154px;
+	height: 46px;
+	border: none;
+	outline: none;
+	font-weight: bold;
+	font-size: 18px;
+}
+
+.input_group button {
+	width: 118px;
+	border-radius: 5px;
+	border: none;
+	font-size: 18px;
+	font-weight: bold;
+	box-shadow: 0 4px 8px #FFB30E;
+}
+
+/* giới thiệu */
+.container_2 {
+	display: flex;
+	width: auto;
+	height: 600px;
+	background-image: url(./image/container_2.svg);
+}
+
+.title_order {
+	width: 856px;
+	height: 355px;
+	padding: 132px 0 0 200px;
+}
+
+.title_question {
+	color: #FFFFFF;
+	font-size: 70px;
+	font-weight: bold;
+}
+
+.title_question_p {
+	color: #504F4F;
+	font-size: 20px;
+	margin-bottom: 32px;
+}
+
+.order_card {
+	width: 856px;
+	height: 194px;
+	border-radius: 16px;
+	background-color: #FFFFFF;
+	padding-top: 1px;
+}
+
+.button_order {
+	display: flex;
+	width: 856px;
+	height: 86px;
+}
+
+.button_delivery {
+	width: 148px;
+	height: 38px;
+	border-radius: 8px;
+	background-color: #F172281A;
+	color: #F17228;
+	font-weight: bold;
+	margin: 23px 0 0 23px;
+	padding: 5px 0 0 24px;
+}
+
+.button_pickup {
+	width: 148px;
+	height: 38px;
+	border: none;
+	font-weight: bold;
+	color: #757575;
+	margin: 23px 0 0 23px;
+	padding: 5px 0 0 24px;
+}
+
+/* nhập địa chỉ order */
+.input_address {
+	display: flex;
+	width: 856px;
+	height: 108px;
+	border-top: 1px solid #9a9999;
+}
+
+.input_enter {
+	width: 593px;
+	height: 49px;
+	background-color: #F5F5F5;
+	border-radius: 8px;
+	margin: 29px 0 0 24px;
+}
+
+.input_enter input {
+	width: 450px;
+	background-color: #F5F5F5;
+	border: none;
+	outline: none;
+	margin-top: 11px;
+}
+
+.input_enter i {
+	color: #FF7474;
+	margin-left: 16px;
+}
+
+.button_find {
+	width: 199px;
+	height: 60px;
+	background: linear-gradient(to bottom, #FF7A7A, #F65900);
+	border-radius: 8px;
+	margin: 23px 0 0 16px;
+	color: #FFFFFF;
+	font-weight: bold;
+	padding: 19px 0 0 50px;
+}
+
+.img_food img {
+	width: 400px;
+	height: auto;
+	margin: 245px 0 0 240px;
+}
+
+/* phần ưu đãi */
+.food_deals {
+	display: flex;
+	width: 1175px;
+	height: 415px;
+	margin: 80px 0 0 200px;
+}
+
+.deal_card {
+	width: 290px;
+	height: auto;
+	margin-right: 10px;
+}
+
+.img_card {
+	width: 290px;
+	height: 301px;
+	border-radius: 16px;
+	padding: 1px;
+}
+
+.percent_deal {
+	display: flex;
+	width: 120px;
+	height: 83px;
+	background-color: #FFB30E;
+	color: #FFFFFF;
+	border-radius: 0 16px 0 16px;
+	margin: 217px 0 0 -1px;
+}
+
+.number_deal {
+	font-size: 55px;
+	margin-left: 12px;
+	font-weight: bold;
+}
+
+.percent_number {
+	width: auto;
+	height: 41px;
+	font-size: 22px;
+	margin-top: 15px;
+}
+
+.name_dish {
+	color: #424242;
+	font-weight: bold;
+	font-size: 20px;
+	margin-top: 32px;
+}
+
+.day_deal {
+	width: 204px;
+	height: 42px;
+	border-radius: 8px;
+	font-weight: bold;
+	color: #F17228;
+	background-color: #F1722833;
+	font-size: 20px;
+	padding: 5px 0 0 10px;
+	margin-top: 14px;
+}
+
+/* phần các dịch vụ */
+.container_3 {
+	width: 1535px;
+	height: 518px;
+	background: linear-gradient(to bottom, #fcf1d9, #FDEDCA00);
+	margin-top: 80px;
+	padding: 1px;
+}
+
+.quesions_title {
+	color: #F17228;
+	font-weight: bold;
+	font-size: 40px;
+	margin: 80px 0 0 600px;
+}
+
+.features {
+	display: flex;
+	width: 1224px;
+	height: 239px;
+	margin: 71px 0 0 168px;
+	gap: 8px;
+}
+
+.function {
+	width: 300px;
+	height: 239px;
+}
+
+.function i {
+	display: flex;
+	font-size: 90px;
+	color: #FFB800;
+	margin-left: 110px;
+	box-shadow: 0 4px 8px #FFB30E; /* đổ bóng */
+}
+
+.name_function {
+	font-weight: bold;
+	color: #434343;
+	font-size: 20px;
+	margin: 41px 0 0 90px;
+}
+
+.describe_function {
+	width: 300px;
+	height: 50px;
+	color: #9E9E9E;
+	font-size: 16px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+/* phần các mặt hàng phổ biến */
+.container_4 {
+	width: 1535px;
+	height: 518px;
+	background-color: #FDEDCA00;
+
+}
+
+.name_items {
+	color: #212121;
+	font-size: 41px;
+	font-weight: bold;
+	margin-left: 636px;
+}
+
+.popular_items {
+	display: flex;
+	width: 1535px;
+	height: 469px;
+}
+
+.popular_items i {
+	font-size: 56px;
+	color: #FFB20E;
+}
+
+.po_item {
+	width: 245px;
+	height: 469px;
+}
+
+.image_item img {
+	width: 245px;
+	height: auto;
+	border-radius: 14px;
+}
+
+.name_item {
+	font-size: 20px;
+	font-weight: bold;
+	color: #424242;
+	margin-top: 16px;
+}
+
+.location_item {
+	color: #FFB30E;
+	font-size: 20px;
+	margin-top: 8px;
+}
+
+.button_item {
+	width: 245px;
+	height: 60px;
+	background-color: #F17228;
+	color: #FFFFFF;
+	border-radius: 8px;
+	border: none;
+	margin-top: 10px;
+}
+
+.container_5 {
+	width: 1225px;
+	height: 1225px;
+	margin: 120px 0 0 135px;
+	padding: 1px;
+}
+
+.title_restaurant {
+	color: #212121;
+	font-weight: bold;
+	font-size: 41px;
+	margin-left: 430px;
+}
+
+.restaurants {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 19px;
+	width: 1325px;
+	height: 970px;
+	margin-top: 80px;
+}
+
+.card_restaurant {
+	width: 300px;
+	height: 463px;
+}
+
+.img_card_deal {
+	display: flex;
+	width: 300px;
+	height: 280px;
+	border-radius: 16px;
+	padding: 1px;
+}
+
+.card_deal {
+	width: 120px;
+	height: 40px;
+	border-radius: 8px;
+	font-weight: bold;
+	font-size: 18px;
+	color: #FFFFFF;
+	background-color: #F17228;
+	margin: 20px 0 0 20px;
+	padding: 7px 0 0 10px;
+}
+
+.card_fast {
+	width: 90px;
+	height: 40px;
+	background-color: #c22eeb;
+	color: #FFFFFF;
+	border-radius: 8px;
+	font-weight: bold;
+	font-size: 18px;
+	margin: 20px 0 0 5px;
+	padding: 7px 0 0 10px;
+}
+
+.logo_name_res {
+	display: flex;
+	width: 300px;
+	height: 64px;
+	margin-top: 24px;
+}
+
+.logo_name_res img {
+	width: 64px;
+	height: auto;
+}
+
+.name_res {
+	width: 216px;
+	font-size: 18px;
+	color: #424242;
+	margin-left: 20px;
+	font-weight: bold;
+}
+
+.name_res span {
+	color: yellow;
+}
+
+.badge_res {
+	width: 180px;
+	height: 40px;
+	border-radius: 16px;
+	background-color: #F1722833;
+	font-weight: bold;
+	font-size: 18px;
+	color: #af42f8;
+	padding: 6px 0 0 13px;
+	margin-top: 25px;
+}
+
+.badge_res_now {
+	font-weight: bold;
+	font-size: 18px;
+	height: 40px;
+	border-radius: 16px;
+	width: 120px;
+	background-color: #79B93C33;
+	color: #79B93C;
+	padding: 6px 0 0 13px;
+	margin-top: 25px;
+}
+
+.view_all {
+	width: 160px;
+	height: 55px;
+	background: linear-gradient(to bottom, #1bf8ae, #1530f9d2);
+	border-radius: 14px;
+	color: #FFFFFF;
+	border: none;
+	margin-left: 550px;
+	margin-top: 50px;
+	font-weight: bold;
+}
+
+/* phần tìm kiếm theo thực phẩm */
+.container_6 {
+	width: 1525px;
+	height: 571px;
+	background-color: #FEFAF1;
+	margin-top: 50px;
+	padding: 1px;
+}
+
+.title_view {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 1225px;
+	height: 76px;
+	margin: 70px auto;
+	padding: 0 20px;
+	box-sizing: border-box;
+}
+
+.name_view {
+	color: #212121;
+	font-size: 41px;
+	font-weight: bold;
+}
+
+.button_view {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.button_view_all {
+	width: 93px;
+	height: 66px;
+	border: none;
+	background-color: #FEFAF1;
+	font-size: 16px;
+	color: #ff6e0e;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+.button_arrow {
+	width: 76px;
+	height: 66px;
+	border: none;
+	background-color: #FEFAF1;
+	color: #2069aa;
+	font-size: 50px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+}
+
+.food_items {
+	display: flex;
+	width: 1225px;
+	height: 270px;
+	margin: 70px auto;
+	gap: 6px;
+}
+
+.image_food_item {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
+	width: 200px;
+	height: 270px;
+}
+
+.image_food_item img {
+	width: 200px;
+	height: auto;
+	border-radius: 50%;
+}
+
+.image_food_item p {
+	font-weight: bold;
+	font-size: 18px;
+	margin-top: 26px;
+}
+
+/* phần đặt trưng */
+.container_7 {
+	width: 1525px;
+	height: 456px;
+	background-color: #FEEFD0;
+	padding: 1px;
+}
+
+.card_features {
+	display: flex;
+	width: 1000px;
+	height: 246px;
+	background-color: #FFFFFF;
+	border-radius: 46px;
+	margin: 130px 0 0 270px;
+	padding: 1px;
+}
+
+.card_fea {
+	display: flex;
+	width: 260px;
+	height: 136px;
+	margin: 55px 0 0 45px;
+}
+
+.card_fea img {
+	width: 116px;
+	height: auto;
+}
+
+.name_card_fea {
+	background: linear-gradient(to bottom, #FB3C00, #FFB800);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	font-weight: bold;
+	font-size: 26px;
+	text-align: start;
+	margin: 26px 0 0 15px;
+}
+
+.lines_fea {
+	width: 2px;
+	height: 96px;
+	background-color: #CFCFCF;
+	margin: 75px 0 0 35px;
+}
+
+/* phần cài đặt ứng dụng */
+.container_8 {
+	width: 1525px;
+	height: 589px;
+	background-color: #FEEFD0;
+	position: relative;
+	padding: 1px;
+}
+
+.curve-shape {
+	display: flex;
+	align-items: flex-end;
+	width: 1525px;
+	height: 250px;
+	background-color: #5a1589;
+	clip-path: path("M0,0 Q762.5,240 1525,103 L1525,147 L1525,250 L0,250 Z");
+	justify-content: flex-end;
+	position: absolute;
+	bottom: 0;
+	z-index: 1;
+}
+
+.img_install {
+	width: 319px;
+	height: auto;
+	z-index: 2;
+	position: absolute;
+	bottom: 0;
+	margin: 164px 0 0 220px;
+}
+
+.img_install_above {
+	width: 328px;
+	height: auto;
+	z-index: 3;
+	position: absolute;
+	margin: 65px 0 0 490px;
+}
+
+.install_the_app {
+	width: 460px;
+	height: 263px;
+	margin: 118px 0 0 900px;
+}
+
+.name_install {
+	background: linear-gradient(to bottom, #1adaf8, #ff1d52);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	font-weight: bold;
+	font-size: 60px;
+}
+
+.install_the_app p {
+	color: #827E7E;
+	font-size: 15px;
+	margin-top: 10px;
+}
+
+.installed_on {
+	display: flex;
+	gap: 10px;
+}
+
+.button_installed {
+	display: flex;
+	width: 202px;
+	height: 60px;
+	background-color: #FFFFFF;
+	border-radius: 5px;
+	margin-top: 20px;
+	border: none;
+	box-shadow: 0 4px 8px #b521d6;
+}
+
+.button_installed i {
+	font-size: 35px;
+	color: #7f28f1;
+	margin-left: 10px;
+}
+
+.name_installed {
+	text-align: left;
+	margin-left: 10px;
+}
+
+.name_installed span {
+	font-weight: bold;
+	font-size: 20px;
+	color: #212121;
+}
+
+.container_9 {
+	width: 1225px;
+	height: 1506px;
+	margin-top: 100px;
+	margin-left: 180px;
+}
+
+.card-title {
+	color: #FFB30E;
+	font-size: 40px;
+	font-weight: bold;
+}
+
+.card-title span {
+	color: #353535;
+}
+
+.button_card_title {
+	width: 350px;
+	height: 55px;
+	border-radius: 8px;
+	background: linear-gradient(to bottom, #73fc29, #FF8A00);
+	color: #FFFFFF;
+	font-weight: bold;
+	font-size: 16px;
+	border: none;
+	box-shadow: 0 4px 8px #FFB30E;
+}
+
+/* phần câu hỏi khách hàng */
+.container_10 {
+	display: flex;
+	width: 1525px;
+	height: 400px;
+	background-image: url(./image/Image-10-1.svg);   /* nền*/
+	padding: 1px;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 100px;
+}
+
+.quesion_client {
+	display: flex;
+	height: 100px;
+	justify-content: center;
+	flex-wrap: wrap;
+	align-items: center;
+	color: #FFFFFF;
+	font-weight: bold;
+	font-size: 55px;
+	text-align: center;
+}
+
+.quesion_button {
+	width: 233px;
+	height: 55px;
+	border-radius: 8px;
+	background: linear-gradient(to bottom, #a7f128, #f19028);
+	color: #FFFFFF;
+	font-weight: bold;
+	font-size: 16px;
+	border: none;
+	box-shadow: 0 4px 8px #6b23aa;
+}
+
+.container_11 {
+	width: 100%;
+	height: 836px;
+	background-color: #212121;
+	color: #FFFFFF;
+	padding: 1px;
+}
+
+.our_top_cities {
+	width: 1125px;
+	height: 236px;
+	margin: 90px 0 0 190px;
+}
+
+.title_our-top {
+	width: 131px;
+	height: 30px;
+	font-weight: bold;
+	font-size: 20px;
+
+}
+
+.list_our_top {
+	display: flex;
+	width: 1125px;
+	height: 154px;
+	gap: 90px;
+}
+
+.list_our_top ul {
+	width: 144px;
+	height: 154px;
+	margin-top: 40px;
+	list-style: none;
+}
+
+/* phần menu */
+.menu_subscription {
+	display: flex;
+	width: 1125px;
+	height: 383px;
+	border-top: 2px solid #424242;
+	margin: 40px 0 0 190px;
+	gap: 25px;
+}
+
+.item_menu {
+	width: 167px;
+	height: 186px;
+	margin-top: 63px;
+}
+
+.name_menu {
+	font-weight: bold;
+	font-size: 18px;
+	color: #FFFFFF;
+	margin-bottom: 25px;
+}
+
+.item_menu li {
+	list-style: none;
+}
+
+.follow_us {
+	width: 460px;
+	height: 254px;
+	margin: 60px 0 0 100px;
+}
+
+.title_follow {
+	color: #ADADAD;
+	font-weight: bold;
+	font-size: 18px;
+}
+
+.logo_follow {
+	display: flex;
+	color: #9f9e9e;
+	gap: 15px;
+	margin-top: 40px;
+}
+
+.follow_us p {
+	margin-top: 35px;
+}
+
+.input_follow {
+	width: 300px;
+	height: 60px;
+	border-radius: 8px;
+	background-color: #424242;
+	color: #ADADAD;
+	font-size: 18px;
+	padding: 15px 0 0 10px;
+}
+
+.input_follow input {
+	background-color: #424242;
+	border: none;
+	outline: none;
+}
+
+.button_sub {
+	width: 120px;
+	height: 60px;
+	border-radius: 8px;
+	background: linear-gradient(to bottom, #4edc91, #2ff291);
+	box-shadow: 0 4px 8px #78fb05;
+	border: none;
+	color: #FFFFFF;
+	font-size: 16px;
+	font-weight: bold;
+	margin-left: 10px;
+}
+
+.end {
+	display: flex;
+	width: 1125px;
+	height: 53px;
+	border-top: 2px solid #424242;
+	margin-left: 190px;
+	color: #F5F5F5;
+}
+
+.end_1 {
+	width: 100%;
+	height: 18px;
+	font-size: 14px;
+	margin-top: 16px;
+}
+
+.end_1 span {
+	font-weight: bold;
+}
+
+.end_2 {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	width: 100%;
+	height: 18px;
+	gap: 5px;
+	margin-top: 16px;
+}
+
+.end_2 i {
+	color: #fa1240;
+}
+
+.end_2 span {
+	font-weight: bold;
+}
+
+/* Hiệu ứng click vào hình món ăn (bounce effect) */
+.image_food_item {
+	text-align: center;
+	cursor: pointer;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image_food_item img {
+	width: 200px;
+	height: 200px;
+	border-radius: 50%;
+	transition: transform 0.3s ease;
+}
+
+/* Hover nhẹ */
+.image_food_item:hover {
+	transform: scale(1.05);
+}
+
+/* Khi click */
+.image_food_item.active {
+	animation: bounce 0.5s ease;
+	box-shadow: 0 0 20px #ffb30e;
+}
+
+/* Tạo chuyển động nhảy */
+@keyframes bounce {
+	0%   { transform: scale(1); }
+	30%  { transform: scale(1.2) translateY(-10px); }
+	50%  { transform: scale(0.95) translateY(0); }
+	70%  { transform: scale(1.05) translateY(-5px); }
+	100% { transform: scale(1) translateY(0); }
+}
+
+

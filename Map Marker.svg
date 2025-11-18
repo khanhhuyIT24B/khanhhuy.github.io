@@ -1,0 +1,33 @@
+<svg width="166" height="192" viewBox="0 0 166 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_21121_2020)" filter="url(#filter0_dd_21121_2020)">
+<path d="M83 21C106.165 21 125 39.6954 125 62.6562C125 77.8084 118.159 86.5396 105.249 102.918C99.7195 109.933 92.8236 118.681 84.8984 130.016C84.4686 130.63 83.7601 131 83 131C82.2399 131 81.5314 130.63 81.1016 130.016C73.094 118.563 66.168 109.783 60.6143 102.742C47.7931 86.4889 41 77.825 41 62.6562C41 39.6954 59.8345 21 83 21Z" fill="url(#paint0_linear_21121_2020)" stroke="url(#paint1_linear_21121_2020)" stroke-width="2"/>
+<path d="M83 86C70.3178 86 60 75.6822 60 63C60 50.3178 70.3178 40 83 40C95.6822 40 106 50.3178 106 63C106 75.6822 95.6822 86 83 86Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_dd_21121_2020" x="0" y="0" width="166" height="192" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="20"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.680498 0 0 0 0 0 0 0 0 0.29 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_21121_2020"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.680498 0 0 0 0 0 0 0 0 0.26 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_21121_2020" result="effect2_dropShadow_21121_2020"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_21121_2020" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_21121_2020" x1="83" y1="-22.8025" x2="83" y2="169.452" gradientUnits="userSpaceOnUse">
+<stop offset="0.630208" stop-color="#FFAE00"/>
+<stop offset="1" stop-color="#FFCD1E"/>
+</linearGradient>
+<linearGradient id="paint1_linear_21121_2020" x1="83" y1="20" x2="83" y2="132" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF9F00"/>
+<stop offset="1" stop-color="#FFB800"/>
+</linearGradient>
+<clipPath id="clip0_21121_2020">
+<rect width="86" height="112" fill="white" transform="translate(40 20)"/>
+</clipPath>
+</defs>
+</svg>
